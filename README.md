@@ -1,5 +1,26 @@
 # WebGoat: A deliberately insecure Web Application
 
+## Windows x64 실습 시작
+
+Git이 설치된 Windows 10 최신 버전 또는 Windows 11에서 PowerShell을 열고 실행하세요.
+
+```powershell
+git clone https://github.com/dkfkaf/WebGoat.git
+cd WebGoat
+.\lab.cmd
+```
+
+처음에는 인터넷 연결이 필요합니다. 스크립트가 Temurin JDK 25를 프로젝트의
+`.lab` 폴더에 내려받아 SHA-256을 검증하고 Maven Wrapper로 현재 소스를 빌드합니다.
+기존 Java 설정은 유지됩니다. 처음 빌드에는 몇 분이 걸릴 수 있습니다.
+
+- [WebGoat](http://127.0.0.1:8080/WebGoat/)에서 실습 전용 계정을 만드세요.
+- [WebWolf](http://127.0.0.1:9090/WebWolf/)도 함께 실행됩니다.
+- 종료하려면 터미널에서 Ctrl+C를 누르세요. 다시 시작할 때는 저장소에서 `.\lab.cmd`만 실행하세요.
+
+의도적으로 취약한 앱이므로 외부에 공개하지 마세요. 두 포트는 로컬 전용입니다.
+실습 계정과 진행 기록은 각 PC에 저장되며 Git으로 동기화되지 않습니다.
+
 [![Build](https://github.com/WebGoat/WebGoat/actions/workflows/build.yml/badge.svg?branch=develop)](https://github.com/WebGoat/WebGoat/actions/workflows/build.yml)
 [![java-jdk](https://img.shields.io/badge/java%20jdk-25-green.svg)](https://jdk.java.net/)
 [![OWASP Labs](https://img.shields.io/badge/OWASP-Lab%20project-f7b73c.svg)](https://owasp.org/projects/)
